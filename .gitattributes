@@ -1,0 +1,7 @@
+* -text
+*.py linguist-language=Python
+*.pt binary
+*.pdf binary
+*.bmp binary
+*.jpg binary
+*.png binary

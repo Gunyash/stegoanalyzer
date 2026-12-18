@@ -1,0 +1,18 @@
+P0008.png — контрольный RGB-файл, 375 × 500 пикселей.
+
+Изображение Egyptian_Mau_62.jpg из Oxford-IIIT Pet Dataset
+O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar
+Cats and Dogs, IEEE Conference on Computer Vision and Pattern Recognition, 2012.
+https://www.robots.ox.ac.uk/~vgg/data/pets/
+
+Оксфордский университет указывает лицензию Creative Commons Attribution-
+ShareAlike 4.0 International на набор. Права на снимок остаются за его
+правообладателем. Эта версия предоставляется по той же лицензии.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+После декодирования JPEG сохранена копия в формате PNG без изменения
+размера. Учебное сообщение не добавлялось. Снимок взят из тестовой части,
+для обучения и настройки на этапе 5 не использовался.
+
+SHA-256 последовательности RGB-компонент в порядке строк
+2c85e92a5ff63c1bb80de962ab0e55617f3b5b957374589d63dd519540a70f3b

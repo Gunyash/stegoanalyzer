@@ -1,0 +1,69 @@
+{
+  "model_sha256": "6fe325e0e2acdacc3397656822ba065d7cea7a863916f8ba30f531fd108906af",
+  "val_manifest_sha256": "68aa27a4b205aaa0e2b6851513617ab03eb09123d4ce5d280a0fccf556f13266",
+  "stats_settings_sha256": "cff4c9afa23c1bc4a83ed9aa27b1a5cabd662e6fe18acff031531023097291a7",
+  "validation_fpr_cap": 0.1,
+  "test_manifest_sha256": "b1e19c7fd6cf4b07542d62b8e8a92c255539ed88efbcb086e1937f704f35b81b",
+  "thresholds": {
+    "BMP/PNG": {
+      "cnn": {
+        "val10": 0.497503012418747,
+        "program": 0.48820142447948456,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      },
+      "chi2": {
+        "val10": 0.6581792986501352,
+        "program": 0.6751357906916715,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      },
+      "rs": {
+        "val10": 0.2568600708957662,
+        "program": 0.015719717760202298,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      },
+      "spa": {
+        "val10": 0.3657626624355608,
+        "program": 0.21163088267225486,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      },
+      "hist": {
+        "val10": 0.8124601594182352,
+        "program": 0.8160603488057505,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      }
+    },
+    "JPEG": {
+      "cnn": {
+        "val10": 0.5013726949691774,
+        "program": 0.48820142447948456,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      },
+      "jpeg_ac": {
+        "val10": 0.01332659555274682,
+        "program": 0.017331775339365824,
+        "val_controls": 20,
+        "val_no_answer": 0,
+        "val_fp": 2,
+        "val_max_fp": 2
+      }
+    }
+  }
+}

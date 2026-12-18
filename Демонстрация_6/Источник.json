@@ -1,0 +1,30 @@
+{
+  "source": {
+    "id": "N3342",
+    "split": "test",
+    "source_path": "pets/N3342.jpg",
+    "sha256": "1a4656abc7fb3a6fe357053938862faa5c336d7283dddd2f5cc9247c24613cc7",
+    "width": "500",
+    "height": "428",
+    "category": "keeshond",
+    "group": "dog",
+    "dhash": "7e9667e76de3e7df",
+    "original": "images/keeshond_186.jpg",
+    "author": "O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar. Oxford-IIIT Pet Dataset",
+    "source_url": "https://www.robots.ox.ac.uk/~vgg/data/pets/",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "modified": {
+    "file": "RGB_10.png",
+    "method": "lsb_replace",
+    "rate": 10,
+    "bits": 64200,
+    "changes": 32017
+  },
+  "jpeg_quality": 85,
+  "sha256": {
+    "RGB.png": "5e15fc78e14ed80a0f27cca22d7ca4004dc597b4e88133f6680154514158c796",
+    "JPEG.jpg": "24df68d64bf5f0165e16a8ade95d3b48ca4e88c743052a7fa606ac843c3a043f",
+    "RGB_10.png": "3117ebf38e305ad2057e5c6e12ab488d5b1e9a7d9406d2d1aa0e942daa4461b3"
+  }
+}

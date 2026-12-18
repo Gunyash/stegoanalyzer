@@ -1,0 +1,14 @@
+Примеры изображений
+
+X0026 — Kate Ter Haar, 5997702776, Flickr.
+https://www.flickr.com/photos/katerha/5997702776/
+https://creativecommons.org/licenses/by/2.0/
+Изображение подготовлено для анализа в оттенках серого. Сохранены контрольные BMP и JPEG и учебная копия BMP с записью в 25 % позиций.
+
+P0008 и N3342 — Oxford-IIIT Pet Dataset.
+O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar. Cats and Dogs, 2012.
+https://www.robots.ox.ac.uk/~vgg/data/pets/
+https://creativecommons.org/licenses/by-sa/4.0/
+В комплекте приведены подготовленные контрольные кадры и учебная копия RGB с записью в 10 % компонент. Подробности сохранены в файлах «Атрибуция.txt» рядом с примерами. Условия CC BY-SA 4.0 относятся к этим изображениям и их производным.
+
+Для изображений сохранены сведения об авторах и условиях из реестров проекта. В переносимой версии лицензии Python и библиотек находятся в каталоге runtime.

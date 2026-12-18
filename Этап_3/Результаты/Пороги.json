@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "calibration_split": "val",
+  "source_ids": [
+    "F017",
+    "F018",
+    "F019",
+    "F020",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F065",
+    "F066",
+    "F067",
+    "F068",
+    "F089",
+    "F090",
+    "F091",
+    "F092",
+    "F113",
+    "F114",
+    "F115",
+    "F116"
+  ],
+  "target_method": {
+    "chi2": "lsb_replace",
+    "rs": "lsb_replace",
+    "spa": "lsb_replace",
+    "hist": "lsb_match",
+    "jpeg_ac": "jpeg_ac"
+  },
+  "thresholds": {
+    "chi2": 0.6751357906916715,
+    "rs": 0.015719717760202298,
+    "spa": 0.21163088267225486,
+    "hist": 0.8160603488057505,
+    "jpeg_ac": 0.017331775339365824
+  }
+}
